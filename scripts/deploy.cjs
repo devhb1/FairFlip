@@ -12,7 +12,7 @@ const ENTROPY_CONTRACT = "0x41c9e39574F40Ad34c79f1C99B66A45eFB830d4c";
 const ENTROPY_PROVIDER = "0x6CC14824Ea2918f5De5C2f75A9Da968ad4BD6344";
 
 // Initial funding amount for contract operations
-const INITIAL_FUNDING = hre.ethers.parseEther("0.5"); // 0.5 ETH for entropy fees + payouts
+const INITIAL_FUNDING = "0.5"; // 0.5 ETH for entropy fees + payouts
 
 async function main() {
     console.log("\n🎲 FairFlip Deployment Script");
